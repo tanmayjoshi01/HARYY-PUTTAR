@@ -9,3 +9,6 @@ exports/
 __pycache__/
 *.pyc
 .DS_Store
+sounds/
+*.mp3
+*.wav
