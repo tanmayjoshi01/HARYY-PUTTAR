@@ -18,7 +18,7 @@ from dabs import DabDetector, ELBOW, SHOULDER, WRIST
 MODEL_URL = ("https://storage.googleapis.com/mediapipe-models/pose_landmarker/"
              "pose_landmarker_full/float16/1/pose_landmarker_full.task")
 FOLDER = Path(__file__).resolve().parent
-SOUND_FILE = FOLDER / "sounds" / "avada-kedavra-warning.mp3"
+SOUND_FILE = FOLDER / "avada-kedavra-warning.mp3"
 WINDOW = "Avada Kedavra"
 
 # Colours are (blue, green, red), as OpenCV expects.
